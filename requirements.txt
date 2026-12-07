@@ -1,0 +1,11 @@
+numpy>=1.24,<3
+pandas>=2.0,<3
+scipy>=1.10
+statsmodels>=0.14
+scikit-learn>=1.2
+av
+praatio>=6,<7
+praat-parselmouth
+bournemouth-forced-aligner[ja,ph66]==2.1.0
+transformers>=4.30,<5
+soundfile>=0.12.1
